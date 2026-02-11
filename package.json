@@ -1,0 +1,15 @@
+{
+  "name": "lexicon-oracle",
+  "version": "1.0.0",
+  "description": "語彙の神託 — The Pi Lexicon speaks. We interpret.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
